@@ -5,9 +5,10 @@ The data model consists of the following items
   * hierarchical structure (link to parent)
   * required conditions
   * activation conditions (with probability)
+  * (?actions like set ringtone volume?)
 * Conditions (to autodetect activities)
   * name
-  * type (location, acceleration, WLAN SSID, BT, time, calendar entries)
+  * type (location, acceleration, WLAN SSID, BT, time, calendar entries, NFC)
 * Logbook
   * Activity entry (start + stop time)
   * location (if configured)
