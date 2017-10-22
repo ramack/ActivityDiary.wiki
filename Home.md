@@ -9,3 +9,5 @@ Target of this app is to provide a diary for any form of activities with the fol
 * global search (When did I plant the potato in the last years? -> search for potato)
 * integration of different data sources like weather, location, etc.
 * some form of activity templates should be integrated
+
+See [Data-Model](Data-Model) for a description of the internal structure of the stored data.
