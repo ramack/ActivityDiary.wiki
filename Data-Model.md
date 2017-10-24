@@ -1,5 +1,5 @@
 The data model consists of the following items
-* Activities (not the Android UI-Activities)
+* DirayActivities (not the Android UI-Activities, that's why we prefix the name with Diary)
   * name
   * aliases (in case the name is not obvious and the same activity should be found by different names)
   * hierarchical structure (link to parent)
