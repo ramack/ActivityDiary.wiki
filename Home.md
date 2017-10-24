@@ -1,7 +1,7 @@
 Target of this app is to provide a diary for any form of activities with the following features
 * android based
 * cloud support (in whatever form, we have to see)
-* autodetection of activities with some form form of "conditions" (e. g. while condition "bluetooth connection to car" evaluates true activity "driving" is logged, GPS location of the garden logs activity "gardening")
+* autodetection of activities with some form of "conditions" (e. g. while condition "bluetooth connection to car" evaluates true activity "driving" is logged, GPS location of the garden logs activity "gardening")
 * activities are organized in a hierarchical structure (gardening can have the "sub-activity" planting potato)
 * manual log entries can be created for the activities, they can be free text, but also structured data to allow statistics (amount of harvested potato over the years)
 * planting potato cannot be autodeteced, but logged manually
