@@ -12,7 +12,7 @@ The data model consists of the following items
   * id (_ID)
   * type (location, acceleration, WLAN, BT, time, calendar entries, NFC)
   * parameter (e.g. SSID for WLAN)
-* Logbook
+* Diray
   * id (_ID)
   * Activity entry (start + stop time)
   * location (if configured)
