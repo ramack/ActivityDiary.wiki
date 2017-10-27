@@ -10,7 +10,8 @@ The data model consists of the following items
 * Conditions (to autodetect activities)
   * name
   * id (_ID)
-  * type (location, acceleration, WLAN SSID, BT, time, calendar entries, NFC)
+  * type (location, acceleration, WLAN, BT, time, calendar entries, NFC)
+  * parameter (e.g. SSID for WLAN)
 * Logbook
   * id (_ID)
   * Activity entry (start + stop time)
