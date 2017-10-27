@@ -17,7 +17,7 @@ The data model consists of the following items
   * Activity entry (start + stop time)
   * location (if configured)
   * Manual log (text/image linked to an activity and datetime)
-* Templates
+* Templates (planned, but nyi)
   * id (_ID)
   * Activities with Conditions, but they are not active
   * on adding of a new activity the templates shall be searched for a fitting template and the template conditions to be suggested but values to be filled.
