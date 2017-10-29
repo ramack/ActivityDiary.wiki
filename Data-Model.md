@@ -1,5 +1,5 @@
 The data model consists of the following items
-* DirayActivities (not the Android UI-Activities, that's why we prefix the name with Diary)
+* DiaryActivities (not the Android UI-Activities, that's why we prefix the name with Diary)
   * name
   * id (_ID)
   * aliases (in case the name is not obvious and the same activity should be found by different names)
@@ -12,7 +12,7 @@ The data model consists of the following items
   * id (_ID)
   * type (location, acceleration, WLAN, BT, time, calendar entries, NFC)
   * parameter (e.g. SSID for WLAN)
-* Diray
+* Diary
   * id (_ID)
   * Activity entry (start + stop time)
   * location (if configured)
@@ -21,3 +21,5 @@ The data model consists of the following items
   * id (_ID)
   * Activities with Conditions, but they are not active
   * on adding of a new activity the templates shall be searched for a fitting template and the template conditions to be suggested but values to be filled.
+
+An additional idea might be to add tags. E. g. the activity "planting" could have a tag attached for linking it to "potato" or "tomato", while the activity "harvesting" could share the same tag...
