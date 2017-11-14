@@ -8,7 +8,7 @@ The data model consists of the following items
   * required conditions
   * activation conditions (with probability)
   * (?actions like set ringtone volume?)
-* Conditions (to autodetect activities)
+* Conditions (to autodetect activities, planned by nyi)
   * name
   * id (_ID)
   * type (location, acceleration, WLAN, BT, time, calendar entries, NFC)
@@ -17,7 +17,7 @@ The data model consists of the following items
   * id (_ID)
   * Activity entry (start + stop time)
   * location (if configured)
-  * Manual log (text/image linked to an activity and datetime)
+  * Manual log (text/image linked to an activity)
 * Templates (planned, but nyi)
   * id (_ID)
   * Activities with Conditions, but they are not active
