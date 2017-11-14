@@ -16,8 +16,10 @@ The data model consists of the following items
 * Diary
   * id (_ID)
   * Activity entry (start + stop time)
-  * location (if configured)
   * Manual log (text/image linked to an activity)
+* Locations (only filled if configured, planned but nyi)
+ * did (foreign key for diary entry)
+ * location
 * Templates (planned, but nyi)
   * id (_ID)
   * Activities with Conditions, but they are not active
