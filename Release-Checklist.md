@@ -2,6 +2,7 @@ For a new release finish this checklist
 * update versionCode and versionName in app/build.gradle
 * Check all issues associated with the next milestone
 * check README if updates are needed
+* create new screenshots
 * create a git tag
     git tag vX.Y
     git push origin vX.Y
