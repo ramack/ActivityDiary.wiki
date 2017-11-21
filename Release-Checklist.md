@@ -1,6 +1,6 @@
 For a new release finish this checklist
 * update versionCode and versionName in app/build.gradle
-* Check all issues associated with the next milestone
+* Check all issues associated with the next milestone and clsoe the milestone on github
 * check README if updates are needed
 * create new screenshots
 * update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
