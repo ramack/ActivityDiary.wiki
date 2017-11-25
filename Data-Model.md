@@ -3,6 +3,7 @@ The data model consists of the following items
   * name
   * color
   * id (_ID)
+  * deleted (_DELETED)
   * aliases (in case the name is not obvious and the same activity should be found by different names)
   * hierarchical structure (link to parent)
   * required conditions
@@ -15,8 +16,14 @@ The data model consists of the following items
   * parameter (e.g. SSID for WLAN)
 * Diary
   * id (_ID)
+  * deleted (_DELETED)
   * Activity entry (start + stop time)
   * Manual log (text/image linked to an activity)
+* DiaryImage
+  * id (_ID)
+  * deleted (_DELETED)
+  * uri (URI) string specifying the image resource
+  * diary_id (DIARY_ID) foreign key into Diary table
 * Locations (only filled if configured, planned but nyi)
  * did (foreign key for diary entry)
  * location
