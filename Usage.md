@@ -8,4 +8,6 @@ The most important views are
 * edit the available activities
 * settings
 
+You can log each activity as often as you want, just not several times in a row. For each of this instances you can add a note and attach pictures.
+
 A long click on entries in the history allows you rewriting the note. It is not yet a full rewrite of the history, but at least something.
