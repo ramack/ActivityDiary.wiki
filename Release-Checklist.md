@@ -7,6 +7,6 @@ For a new release finish this checklist
 * update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
 * drop summary of changes since last revision into a file called whatsnew in each locale folder and in the release notes on github
 * create a tag
-`    git tag vX.Y`
-    `git push origin vX.Y`
+`    git tag vX.Y.Z`
+`    git push origin vX.Y.Z`
 * build/Generate Signed APK (and publish it to GPlay) by `./gradlew publishGplayRelease`, f-droid should be automated by tagging
