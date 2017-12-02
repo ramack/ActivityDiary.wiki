@@ -1,0 +1,3 @@
+ActivityDiary is not only open in terms of development, but also you are invited to interface with it. At the moment the ContentProvider de.rampro.activitydiary.provider provides full access and you can access it within foreign apps.
+
+Nevertheless you are warmly invited to get in contact with the author(s) of ActivityDiary to investigate into "the clean" way how to interface as we might need some cleanup to make it work smoothly - here is the promise to support you with your plans, as ActivityDiary is intended to be open and work together with other apps to provide the best possible experience to our users.
