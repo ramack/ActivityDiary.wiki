@@ -9,4 +9,5 @@ For a new release finish this checklist
 * create a tag
 `    git tag vX.Y.Z`
 `    git push origin vX.Y.Z`
+* create release note from [github tag](https://github.com/ramack/ActivityDiary/tags)
 * build/Generate Signed APK (and publish it to GPlay) by `./gradlew publishGplayRelease`, f-droid should be automated by tagging
