@@ -11,3 +11,4 @@ For a new release finish this checklist
 `    git push origin vX.Y.Z`
 * create release note from [github tag](https://github.com/ramack/ActivityDiary/tags)
 * build/Generate Signed APK (and publish it to GPlay) by `./gradlew publishGplayRelease`, f-droid should be automated by tagging
+* for stable releases check the box in Google Play Console to push that beta version to the stable track
