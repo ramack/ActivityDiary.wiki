@@ -3,6 +3,7 @@ For a new release finish this checklist
 * check all issues associated with the next milestone and clsoe the milestone on github
 * check README if updates are needed
 * check for needed updates in [User Manual](https://github.com/ramack/ActivityDiary/wiki/Usage)
+* check localization and request updates from contributors
 * create new screenshots
 * update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
 * drop summary of changes since last revision into a file called whatsnew in each locale folder and in the release notes on github
