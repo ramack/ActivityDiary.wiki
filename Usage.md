@@ -1,7 +1,7 @@
 You should know a few things about the usage of ActivityDiary.
 
 The most important action you should know is to select your current activity. For that tap on one of the activities in the list on the lower area of the main view:
-<img src="https://raw.githubusercontent.com/ramack/ActivityDiary/master/app/src/main/play/en-US/listing/phoneScreenshots/Screenshot_SelectActivity.png" width="200">
+<br/><img src="https://raw.githubusercontent.com/ramack/ActivityDiary/master/app/src/main/play/en-US/listing/phoneScreenshots/Screenshot_SelectActivity.png" width="200"><br/>
 This will change the content of the upper area, which is dedicated to the current activity.
 
 General navigation via the navigation drawer popup, reachable via the sandwich in the action bar, or by swiping in from the left side.
