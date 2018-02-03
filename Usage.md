@@ -15,3 +15,5 @@ The most important views are
 You can log each activity as often as you want, just not several times in a row. For each of this instances you can add a note and attach pictures.
 
 A long click on entries in the history allows you rewriting the note. It is not yet a full rewrite of the history, but at least something.
+
+The Activities in the list are sorted based on [[Conditions]]. You can select in the preferences which conditions shall be taken into account and what weight they shall have. With this you can choose pure alphabetical sorting or decide how next activities are guessed. Also there is a search function.
