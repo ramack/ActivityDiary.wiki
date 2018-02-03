@@ -11,9 +11,9 @@ Here is a small documentation of the internals of Conditions:
 - ActivityHelper collects the results of all conditions and sums them up
 
 # List of implemented Conditions
-- Alphabetical Sort
-  activities starting with "a" get higher likelihood, mainly helpful in cases where other conditions lead to equal likelihood, or the user wants to use only alphabetical sorting
-- Predecessor
-  activities that have been following the current activity in the diary are more likely
-- Global Occurrence
-  likelihood of all activities defined by the global amount of how often they have been in the diary (frequency, not time)
+## Alphabetical Sort
+activities starting with "a" get higher likelihood, mainly helpful in cases where other conditions lead to equal likelihood, or the user wants to use only alphabetical sorting
+## Predecessor
+activities that have been following the current activity in the diary are more likely
+## Global Occurrence
+likelihood of all activities defined by the global amount of how often they have been in the diary (frequency, not time)
