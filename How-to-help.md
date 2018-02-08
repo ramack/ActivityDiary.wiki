@@ -16,5 +16,7 @@ An alternative would be to distribute apks with a debug version, which you can i
 
 Please let me know what you prefer, that I can setup this.
 
+In all cases you can export your data from the settings menu and also import this, after you reinstalled the app or to move data between debug and release apks back and forth.
+
 # Contributing Code
 The level for the advances users is for sure code contribution. You can always send pull request, and I am happy about those. Nevertheless, I would suggest, that you first discuss in a ticket the feature you want to add or the bug you wanna fix. You can select one of the issues tagged with "help wanted" but finally the best would be to start with something you personally are interested in.
