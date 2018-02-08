@@ -1,4 +1,4 @@
-These days are awesome, because this app attracted a few users, some even willing to help. So let me try to do something for them.
+These days are awesome, because this app attracted a few users, some even willing to help. So let me try to do something for them. In all cases please consider the [Code of Conduct](https://github.com/ramack/ActivityDiary/blob/master/CODE_OF_CONDUCT.md) and the notes on [licensing](https://github.com/ramack/ActivityDiary/#license-and-copyright) and [contribution](https://github.com/ramack/ActivityDiary/#authors-and-contribution)
 
 # Adding translations
 Translating is not very complicated but very important. To start with a new language go on like that:
