@@ -5,7 +5,7 @@ Translating is not very complicated but very important. To start with a new lang
 * fork the repository on github and clone that one to your disk
 * create the directory structure for the new langauge code in app/src/main/play/ (copy an existing one, preferably en-US or de-DE - the ones I maintain) and update it with content for your language
 * add a new strings.xml in app/src/main/res/values-XX either manually or using Anrdoid Studio
-In the long it seems worth to use a translation platform. I checked crowdin, which seems feasible. Any objections or alternatives?
+In the long it seems worth to use a translation platform. I checked crowdin, which seems feasible. Any objections or alternatives? - Otherwise I'm looking forward to see you [there](https://crwd.in/activitydiary).
 
 In case you are even willing to do more than a one-time translation I am happy if you decide to maintain a language. Give me a note and I will get in contact with you before a release and ask to complete the new strings and also translate the latest changes / aka release notes in app/src/main/play/xx-XX/whatsnew.
 
