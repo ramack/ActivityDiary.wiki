@@ -7,6 +7,7 @@ For a new release finish this checklist
 * create new screenshots
 * update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
 * drop summary of changes since last revision into a file called whatsnew in each locale folder and in the release notes on github
+* update translations in crowdin
 * create a tag
 `    git tag vX.Y.Z`
 `    git push origin vX.Y.Z`
