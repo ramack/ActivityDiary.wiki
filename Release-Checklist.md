@@ -1,12 +1,12 @@
 For a new release finish this checklist
+* drop summary of changes since last revision into a file called whatsnew in each locale folder and in the release notes on github
+* update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
+* notify translators and ask for updates on crowdin
 * update versionCode and versionName in app/build.gradle
 * check all issues associated with the next milestone and clsoe the milestone on github
 * check README if updates are needed
 * check for needed updates in [User Manual](https://github.com/ramack/ActivityDiary/wiki/Usage)
-* check localization and request updates from contributors
 * create new screenshots
-* update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
-* drop summary of changes since last revision into a file called whatsnew in each locale folder and in the release notes on github
 * update translations in crowdin
 * create a tag
     `git tag vX.Y.Z`
