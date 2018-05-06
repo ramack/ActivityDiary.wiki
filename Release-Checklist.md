@@ -3,7 +3,7 @@ For a new release finish this checklist
 * update meta data in ActivityDiary/app/src/main/play (so far a status is in "fulldescription")
 * notify translators and ask for updates on crowdin
 * update versionCode and versionName in app/build.gradle
-* check all issues associated with the next milestone and clsoe the milestone on github
+* check all issues associated with the next milestone and close the milestone on github
 * check README if updates are needed
 * check for needed updates in [User Manual](https://github.com/ramack/ActivityDiary/wiki/Usage)
 * create new screenshots
