@@ -17,8 +17,8 @@ The data model consists of the following items
 * Diary
   * id (_ID)
   * deleted (_DELETED)
-  * Activity entry (start + stop time)
-  * Manual log (text/image linked to an activity)
+  * Activity entry (start + stop time, in milliseconds since epoch)
+  * Manual log (text/image linked to an activity _NOTE)
 * DiaryImage
   * id (_ID)
   * deleted (_DELETED)
