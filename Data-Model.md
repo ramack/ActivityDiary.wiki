@@ -1,4 +1,6 @@
-The data which is stored by ActivityDiary is made available via ContentProvider and described by a corresponding [contract class](https://github.com/ramack/ActivityDiary/blob/master/app/src/main/java/de/rampro/activitydiary/db/ActivityDiaryContract.java). It consists of the following entities and their attributes:
+The data which is stored by ActivityDiary is made available via ContentProvider and described by a corresponding [contract class](https://github.com/ramack/ActivityDiary/blob/master/app/src/main/java/de/rampro/activitydiary/db/ActivityDiaryContract.java). The app itself shall access the data only via content provider, to prevent access from multiple threads on the database.
+
+The data model consists of the following entities and their attributes:
 
 * DiaryActivities (not the Android UI-Activities, that's why we prefix the name with Diary)
   * TEXT: name
