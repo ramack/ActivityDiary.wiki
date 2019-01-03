@@ -23,6 +23,7 @@ The Activities in the list are sorted based on [[Conditions]]. You can select in
 
 # ADD
 - tooltip on actions
+- statistics
 - behavior on undelete vs rename deleted
 - condition weights cfg.
 - show deleted (maybe a chapter about how to handled deleted activities)
