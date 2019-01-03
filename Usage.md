@@ -13,11 +13,9 @@ General navigation is done via the navigation drawer popup, reachable via the sa
 <br/><img src="https://raw.githubusercontent.com/ramack/ActivityDiary/master/app/src/main/play/en-US/listing/phoneScreenshots/03_Screenshot_Navigation.jpg" width="200"><br/>
 
 For looking up what you did in some time ago you select **Diary** from the navigation menu:
-<br/><img src="https://raw.githubusercontent.com/ramack/ActivityDiary/master/app/src/main/play/en-US/listing/phoneScreenshots/02_Screenshot_History.jpg" width="200"><br/>. The magnifier glass in the top right corner allows you to search in the notes, the activity names, everywhere or after entering a date in the calendar.
+<br/><img src="https://raw.githubusercontent.com/ramack/ActivityDiary/master/app/src/main/play/en-US/listing/phoneScreenshots/02_Screenshot_History.jpg" width="200"><br/>
 
-The most important views are
-* statistics and map view
-* settings
+The magnifier glass in the top right corner allows you to search in the notes, the activity names, everywhere or after entering a date in the calendar.
 
 You can log each activity as often as you want, to do so several times in a row you have to finish it before restarting the same activity. By selecting another activity the current one is automatically stopped. For each of this instances you can add a note and attach pictures.
 
