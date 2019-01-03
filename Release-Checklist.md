@@ -5,8 +5,8 @@ For a new release finish this checklist
 * update versionCode and versionName in app/build.gradle
 * check all issues associated with the next milestone and close the milestone on github
 * check [README](https://github.com/ramack/ActivityDiary/blob/master/README.md) whether updates are needed
-* check for needed updates in [User Manual](https://github.com/ramack/ActivityDiary/wiki/Usage)
 * create new screenshots
+* check for needed updates in [User Manual](https://github.com/ramack/ActivityDiary/wiki/Usage)
 * update translations in crowdin
 * create a tag
     `git tag vX.Y.Z`
